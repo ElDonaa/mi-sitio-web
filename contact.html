@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header >
+
+    <footer>
+      <h2>Contacta con nosotros</h2>
+
+    <form action="#" method="POST">
+        <div>
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required minlength="3" placeholder="Nombre">
+        </div>
+
+        <div>
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required placeholder="nombre@correo.com">
+        </div>
+
+        <div>
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" pattern="[0-9]{8,15}" placeholder="387...">
+        </div>
+
+        <div>
+            <label for="motivo">Motivo de contacto:</label>
+            <select id="motivo" name="motivo" required>
+                <option value="">-- Seleccioná una opción --</option>
+                <option value="consulta">Consulta general</option>
+                <option value="presupuesto">Pedido de presupuesto</option>
+                <option value="soporte">Soporte técnico</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" required minlength="10" rows="5" placeholder="Escribí tu mensaje aquí..."></textarea>
+        </div>
+
+        <div>
+            <input type="checkbox" id="terminos" name="terminos" required>
+            <label for="terminos" style="display: inline;">Acepto los términos y condiciones</label>
+        </div>
+
+        <button type="submit">Enviar Mensaje</button>
+    </form>
+
+        <p>&copy; 2026 Donato Prieto</p>
+    </footer>
+    
+</body>
+</html>
