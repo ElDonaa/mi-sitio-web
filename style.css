@@ -1,0 +1,164 @@
+.listaNav{
+    display: flex;
+    font-size: larger;
+    list-style: none;
+
+}
+.intemNav{
+    padding: 1rem;
+    background-color: #111010;
+
+}
+.ingredientes{
+   
+    border-color: black;
+    border:5px solid #e67e22;
+   
+}
+#pasos{
+    margin-top: 1em;
+}
+
+/* Configuración general */
+body {
+    background-color: #faf3e0; /* Color crema de fondo */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Tarjeta del formulario */
+.contacto-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.contacto-card {
+    max-width: 500px;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Títulos */
+.titulo-contacto {
+    color: #e67e22;
+    text-align: center;
+    margin-top: 0;
+}
+
+.subtitulo-contacto {
+    text-align: center;
+    color: #7f8c8d;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Estilos de los campos */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.campo input, 
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box; /* Evita que el padding ensanche el cuadro */
+    font-size: 16px;
+}
+
+/* Estilo del botón */
+.boton-enviar {
+    background-color: #e67e22;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.boton-enviar:hover {
+    background-color: #d35400; /* Color más oscuro al pasar el mouse */
+}
+
+.texto-centrado {
+    text-align: center;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 450px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #ccc; 
+    border-radius: 8px;    
+    box-sizing: border-box; 
+    transition: all 0.3s ease; 
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none; 
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.3);
+}
+
+input:valid, textarea:valid {
+    border-color: #2ecc71;
+    background-color: #f0fff4;
+}
+
+input:invalid:not(:placeholder-shown), 
+textarea:invalid:not(:placeholder-shown) {
+    border-color: #e74c3c;
+    background-color: #fdf2f2;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
