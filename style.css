@@ -214,3 +214,31 @@ p {
         margin-bottom: 0.5rem;    
     }
 }
+
+.header-principal {
+    background-color: var(--color-secondary); 
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 1rem 2rem;
+    color: white;                   
+}
+
+.listaNav {
+    display: flex;
+    gap: 1.5rem;                   
+    list-style: none;               
+}
+
+
+.intemNav a {
+    text-decoration: none;         
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;     
+}
+
+/* Efecto Hover */
+.intemNav a:hover {
+    color: var(--color-primary);    
+}
