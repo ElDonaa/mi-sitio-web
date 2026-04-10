@@ -277,3 +277,70 @@ p {
     color: var(--color-secondary);
     margin-bottom: 0.8rem;
 }
+
+/* --- SECCIÓN HERO --- */
+.hero {
+    /* Centrado perfecto con Flexbox */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    min-height: 10vh; /* 80% del alto de la pantalla */
+    
+    /* Fondo con degradado usando tus variables */
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: white;
+    padding: 0rem;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem; /* Bien grande para que destaque */
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Botón CTA (Call to Action) */
+.btn-cta {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background-color: white;
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px; /* Botón redondeado tipo "píldora" */
+    transition: all 0.3s ease;
+}
+
+.btn-cta:hover {
+    transform: scale(1.1); /* Se agranda un poquito al pasar el mouse */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* --- FOOTER --- */
+.footer-principal {
+    background-color: #1a1a1a; /* Fondo oscuro */
+    color: #f6f4f4;            /* Texto claro */
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.redes {
+    margin-top: 1.5rem;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.redes a:hover {
+    color: var(--color-secondary); /* Resalta con tu color secundario */
+}
