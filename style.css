@@ -242,3 +242,38 @@ p {
 .intemNav a:hover {
     color: var(--color-primary);    
 }
+
+.contenedor-cards {
+    display: flex;
+    flex-wrap: wrap;        /* Permite que las tarjetas bajen si no hay espacio */
+    gap: 1.5rem;            /* Espacio entre tarjetas */
+    padding: 1rem 0;
+}
+
+.card {
+    /* Responsividad automática: 
+       1 (crece), 1 (se achica), 280px (tamaño base) */
+    flex: 1 1 280px; 
+    
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 12px;    /* Bordes redondeados profesionales */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    
+    /* Transición para que el movimiento sea fluido */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #eee;
+}
+
+/* 3. Efecto Hover (Levantamiento) */
+.card:hover {
+    /* Se mueve 4px hacia arriba */
+    transform: translateY(-4px); 
+    /* La sombra se vuelve un poco más intensa al levantarse */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: var(--color-secondary);
+    margin-bottom: 0.8rem;
+}
