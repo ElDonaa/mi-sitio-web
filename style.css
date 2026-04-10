@@ -245,31 +245,24 @@ p {
 
 .contenedor-cards {
     display: flex;
-    flex-wrap: wrap;        /* Permite que las tarjetas bajen si no hay espacio */
-    gap: 1.5rem;            /* Espacio entre tarjetas */
+    flex-wrap: wrap;       
+    gap: 1.5rem;            
     padding: 1rem 0;
 }
 
-.card {
-    /* Responsividad automática: 
-       1 (crece), 1 (se achica), 280px (tamaño base) */
+.card { 
     flex: 1 1 280px; 
-    
     background-color: white;
     padding: 1.5rem;
-    border-radius: 12px;    /* Bordes redondeados profesionales */
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    border-radius: 12px;   
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
     
-    /* Transición para que el movimiento sea fluido */
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     border: 1px solid #eee;
 }
 
-/* 3. Efecto Hover (Levantamiento) */
-.card:hover {
-    /* Se mueve 4px hacia arriba */
+.card:hover {  
     transform: translateY(-4px); 
-    /* La sombra se vuelve un poco más intensa al levantarse */
     box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
 }
 
@@ -278,24 +271,20 @@ p {
     margin-bottom: 0.8rem;
 }
 
-/* --- SECCIÓN HERO --- */
 .hero {
-    /* Centrado perfecto con Flexbox */
+    
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    
-    min-height: 10vh; /* 80% del alto de la pantalla */
-    
-    /* Fondo con degradado usando tus variables */
+    min-height: 10vh; 
     background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
     color: white;
     padding: 0rem;
 }
 
 .hero-content h1 {
-    font-size: 3.5rem; /* Bien grande para que destaque */
+    font-size: 3.5rem; 
     margin-bottom: 1rem;
 }
 
@@ -304,7 +293,6 @@ p {
     margin-bottom: 2rem;
 }
 
-/* Botón CTA (Call to Action) */
 .btn-cta {
     display: inline-block;
     padding: 1rem 2.5rem;
@@ -312,19 +300,18 @@ p {
     color: var(--color-primary);
     text-decoration: none;
     font-weight: bold;
-    border-radius: 50px; /* Botón redondeado tipo "píldora" */
+    border-radius: 50px; 
     transition: all 0.3s ease;
 }
 
 .btn-cta:hover {
-    transform: scale(1.1); /* Se agranda un poquito al pasar el mouse */
+    transform: scale(1.1); 
     box-shadow: 0 10px 20px rgba(0,0,0,0.2);
 }
 
-/* --- FOOTER --- */
 .footer-principal {
-    background-color: #1a1a1a; /* Fondo oscuro */
-    color: #f6f4f4;            /* Texto claro */
+    background-color: #1a1a1a; 
+    color: #f6f4f4;            
     padding: 3rem 1rem;
     text-align: center;
 }
@@ -342,5 +329,5 @@ p {
 }
 
 .redes a:hover {
-    color: var(--color-secondary); /* Resalta con tu color secundario */
+    color: var(--color-secondary); 
 }
