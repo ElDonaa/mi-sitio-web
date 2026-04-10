@@ -1,3 +1,13 @@
+:root {
+  --color-primary: #3498db;
+  --color-secondary: #F59E0B;;
+  --color-accent: #F59E0B;
+  --color-text: #334155;
+  --color-bg: #F8FAFC;
+  --radius: 8px;
+  --shadow: 0 2px 8px rgba(238, 151, 38, 0.873);
+  --font-main: "Inter", "Segoe UI", Arial, sans-serif;
+}
 .listaNav{
     display: flex;
     font-size: larger;
@@ -6,28 +16,27 @@
 }
 .intemNav{
     padding: 1rem;
-    background-color: #111010;
+   background-color: var(--color-secondary);
 
 }
 .ingredientes{
    
-    border-color: black;
-    border:5px solid #e67e22;
-   
+   border-radius: var(--radius);
+    box-shadow: var(--shadow);
 }
 #pasos{
     margin-top: 1em;
 }
 
-/* Configuración general */
+
 body {
-    background-color: #faf3e0; /* Color crema de fondo */
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-bg);
+    font-family: var(--font-main);
     margin: 0;
     padding: 20px;
 }
 
-/* Tarjeta del formulario */
+
 .contacto-container {
     display: flex;
     justify-content: center;
@@ -38,27 +47,26 @@ body {
 .contacto-card {
     max-width: 500px;
     width: 100%;
-    background-color: #ffffff;
+    background-color: var(--color-bg);
     padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
 }
 
-/* Títulos */
 .titulo-contacto {
-    color: #e67e22;
+    color: var(--color-accent); 
     text-align: center;
     margin-top: 0;
 }
 
 .subtitulo-contacto {
     text-align: center;
-    color: #7f8c8d;
+    color: var(--color-text);
     font-size: 14px;
     margin-bottom: 25px;
 }
 
-/* Estilos de los campos */
+
 .formulario {
     display: flex;
     flex-direction: column;
@@ -69,7 +77,7 @@ body {
     display: block;
     margin-bottom: 8px;
     font-weight: bold;
-    color: #2c3e50;
+    color: var(--color-text);
 }
 
 .campo input, 
@@ -77,26 +85,26 @@ body {
     width: 100%;
     padding: 12px;
     border: 1px solid #ddd;
-    border-radius: 8px;
-    box-sizing: border-box; /* Evita que el padding ensanche el cuadro */
-    font-size: 16px;
+    border-radius: var(--radius);
+    box-sizing: border-box; 
+    font-size: 1rem;
 }
 
-/* Estilo del botón */
+
 .boton-enviar {
-    background-color: #e67e22;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-bg);
     padding: 15px;
     border: none;
-    border-radius: 8px;
+    border-radius: var(--radius);
     cursor: pointer;
-    font-size: 16px;
+    font-size: 1rem;
     font-weight: bold;
     transition: background 0.3s ease;
 }
 
 .boton-enviar:hover {
-    background-color: #d35400; /* Color más oscuro al pasar el mouse */
+    background-color: var(--color-secondary);
 }
 
 .texto-centrado {
@@ -104,7 +112,7 @@ body {
 }
 
 form {
-    background-color: #ffffff;
+    background-color: var(--color-bg);
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
@@ -117,7 +125,7 @@ label {
     display: block;
     margin-bottom: 8px;
     font-weight: 600;
-    color: #333;
+    color:var(--color-text);
 }
 
 input, textarea, select {
@@ -132,26 +140,26 @@ input, textarea, select {
 
 input:focus, textarea:focus, select:focus {
     outline: none; 
-    border-color: #3498db;
+    border-color:var(--color-primary);
     box-shadow: 0 0 8px rgba(52, 152, 219, 0.3);
 }
 
 input:valid, textarea:valid {
     border-color: #2ecc71;
-    background-color: #f0fff4;
+    background-color:var(--color-bg);
 }
 
 input:invalid:not(:placeholder-shown), 
 textarea:invalid:not(:placeholder-shown) {
-    border-color: #e74c3c;
-    background-color: #fdf2f2;
+    border-color: var(--color-accent);
+    background-color: var(--color-bg);
 }
 
 button {
     width: 100%;
     padding: 12px;
-    background-color: #3498db;
-    color: white;
+    background-color:var(--color-primary);
+    color: var(--color-bg);
     border: none;
     border-radius: 8px;
     font-size: 16px;
@@ -160,5 +168,5 @@ button {
 }
 
 button:hover {
-    background-color: #2980b9;
+    background-color: var(--color-primary);
 }
