@@ -331,3 +331,140 @@ p {
 .redes a:hover {
     color: var(--color-secondary); 
 }
+
+/* ====== GRID LAYOUT ====== */
+.layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+}
+
+
+/* ÁREAS */
+.header-area {
+    grid-area: header;
+}
+
+
+/* Ocultar sidebar en mobile */
+.sidebar-area {
+    display: none;
+}
+
+.main-area {
+    grid-area: main;
+}
+
+.footer-area {
+    grid-area: footer;
+}
+
+
+
+
+/* GALERÍA GRID AUTO-RESPONSIVE */
+.galeria-proyectos {
+    margin: 3rem 0;
+    text-align: center;
+}
+
+.titulo-galeria {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-secondary);
+}
+
+/* auto-fit + minmax */
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+    padding: 1rem;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.20);
+}
+
+.tarjeta .icono {
+    font-size: 2.5rem;
+    margin-bottom: 0.8rem;
+}
+
+@media (min-width: 768px) {
+
+    .layout {
+        grid-template-columns: 220px 1fr;
+        grid-template-areas:
+            "header header"
+            "sidebar main"
+            "footer footer";
+    }
+
+    .sidebar-area {
+        display: block;
+        background-color: #f1f1f1;
+        padding: 1rem;
+    }
+
+    .header-principal {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .listaNav {
+        flex-direction: row;
+        gap: 1rem;
+    }
+
+    .contenedor-cards {
+        flex-direction: row;
+    }
+
+    .grid-galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ========================= */
+/* ===== LAPTOP ≥1024px ==== */
+/* ========================= */
+
+@media (min-width: 1024px) {
+
+    .layout {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .grid-galeria {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ========================= */
+/* ===== DESKTOP ≥1440px === */
+/* ========================= */
+
+@media (min-width: 1440px) {
+
+    .layout {
+        max-width: 1400px;
+    }
+
+    .grid-galeria {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

@@ -10,216 +10,234 @@
     <title>Donato</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <p style="font-size: 300%; background-color: rgb(15, 15, 15); color: #f6f4f4;" > Bienvenidos a mi sitio web</p>
-<header class="header-principal">
-    
-    <div class="logo">
-        <h1>Mi Menu</h1>
-        </div>
 
-    <nav>
-        <ul class="listaNav">
-            <li class="intemNav"><a href="#ingredientes">Ingredientes</a></li>
-            <li class="intemNav"><a href="#pasos">Pasos a seguir</a></li>
-            <li class="intemNav"><a href="#contacto">Contacto</a></li>
-        </ul>
-    </nav>
+    <div class="layout">
 
-</header>
+        <!-- ========== HEADER ========== -->
+        <header class="header-principal header-area">
+            <div class="logo">
+                <h1>Mi Menu</h1>
+            </div>
 
+            <nav>
+                <ul class="listaNav">
+                    <li class="intemNav"><a href="#ingredientes">Ingredientes</a></li>
+                    <li class="intemNav"><a href="#pasos">Pasos a seguir</a></li>
+                    <li class="intemNav"><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
 
-<main>
-    <h1 style="text-align: center;">Hoy vamos a aprende a hacer</h1>
-    <div style="text-align: center; margin: 30px 0;">
-        <img src="img/JA5OZ7SPMRHPZAIKGACU272BK4.jpg" alt="" style="max-width: 90%; height: auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
-        <img src="-TD2RBHJPFJGD5J2YJSXNHA3PIY.avif" 
-        alt="Resultado final" 
-        style="max-width: 90%; height: auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
-        <h1 style="text-align: center; margin-bottom: 0;">Flan Casero</h1>
-        <p style="font-size: 1em; margin-top: 0;">El flan casero es uno de los postres más tradicionales y queridos de la gastronomía hispana. Se caracteriza por su textura suave, cremosa y delicada, lograda a base de una mezcla simple de huevos, leche y azúcar.
-            
-Su rasgo más distintivo es el caramelo líquido que lo baña, el cual se funde durante la cocción al baño María, creando ese contraste dulce y ligeramente amargo que lo hace irresistible. Es un postre que se sirve frío y que, a pesar de su sencillez, evoca siempre el sabor de la cocina de hogar.</p>
-<img src="img/delicious-flan-served-on-a-white-plate-with-rich-caramel-sauce-in-a-cozy-setting-photo.jpeg" alt="" 
-style="max-width: 90%; height: auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">>
-</div>
-        <section id="ingredientes" class="ingredientes">
-             <h3>Ingredientes<h3>
+        <!-- ========== SIDEBAR ========== -->
+        <aside class="sidebar-area">
+            <h3>Menú</h3>
+            <ul>
+                <li><a href="#ingredientes">Ingredientes</a></li>
+                <li><a href="#pasos">Pasos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </aside>
+
+        <!-- ========== MAIN AREA ========== -->
+        <main class="main-area">
+
+            <p style="font-size: 300%; background-color: rgb(15, 15, 15); color: #f6f4f4;">
+                Bienvenidos a mi sitio web
+            </p>
+
+            <h1 style="text-align: center;">Hoy vamos a aprende a hacer</h1>
+
+            <div style="text-align: center; margin: 30px 0;">
+                <img src="img/JA5OZ7SPMRHPZAIKGACU272BK4.jpg" 
+                alt="" 
+                style="max-width: 90%; height: auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+
+                <img src="-TD2RBHJPFJGD5J2YJSXNHA3PIY.avif" 
+                alt="Resultado final" 
+                style="max-width: 90%; height: auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+
+                <h1 style="text-align: center; margin-bottom: 0;">Flan Casero</h1>
+
+                <p style="font-size: 1em; margin-top: 0;">
+                    El flan casero es uno de los postres más tradicionales y queridos de la gastronomía hispana.
+                    Se caracteriza por su textura suave, cremosa y delicada, lograda a base de una mezcla simple 
+                    de huevos, leche y azúcar.
+                    Su rasgo más distintivo es el caramelo líquido que lo baña, el cual se funde durante la cocción 
+                    al baño María, creando ese contraste dulce y ligeramente amargo que lo hace irresistible.
+                </p>
+
+                <img src="img/delicious-flan-served-on-a-white-plate-with-rich-caramel-sauce-in-a-cozy-setting-photo.jpeg" 
+                alt="" 
+                style="max-width: 90%; height: auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+            </div>
+
+            <!-- INGREDIENTES -->
+            <section id="ingredientes" class="ingredientes">
+                <h3>Ingredientes</h3>
+
                 <h1>Para el caramelo</h1>
                 <ul>
-                    <li>
-                        <p>1 taza de azúcar blanca (200 g).</p>
-
-
-                    </li>
-                    <li>
-                        <p>2 cucharadas de agua (opcional, ayuda a que el azúcar se derrita parejo).
-</p>
-                    </li>
-                    <li>
-
-                        <p>Unas gotas de jugo de limón (evita que el caramelo se cristalice).</p>
-                    </li>
+                    <li><p>1 taza de azúcar blanca (200 g).</p></li>
+                    <li><p>2 cucharadas de agua.</p></li>
+                    <li><p>Unas gotas de jugo de limón.</p></li>
                 </ul>
-             <h1>Para la Mezcla del Flan</h1>
-             <ul>
-                <li>
-                    <p>5 huevos grandes (a temperatura ambiente).</p>
-                </li>
-                <li>
-                    <p>500 ml de leche entera (puedes usar leche evaporada para más cremosidad).</p>
-            
-                </li>
-                <li>
-                    <p>½ taza de azúcar (100 g).</p>
-                </li>
-                <li>
-                    <p>1 cucharadita de esencia de vainilla (o las semillas de una vaina).</p>
-                </li>
-             </ul>
-            
-        </section>
-        
-       <section id="pasos" class="ingredientes">
-             <h3>Pasos a seguir<h3>
+
+                <h1>Para la Mezcla del Flan</h1>
+                <ul>
+                    <li><p>5 huevos grandes.</p></li>
+                    <li><p>500 ml de leche entera.</p></li>
+                    <li><p>½ taza de azúcar (100 g).</p></li>
+                    <li><p>1 cucharadita de esencia de vainilla.</p></li>
+                </ul>
+            </section>
+
+            <!-- PASOS -->
+            <section id="pasos" class="ingredientes">
+                <h3>Pasos a seguir</h3>
+
                 <h1>Para el caramelo</h1>
                 <ul>
-                    <li>
-                        <p>En una sartén o directamente en el molde que vas a usar (si es de metal), pon la taza de azúcar con las dos cucharadas de agua..</p>
-
-
-                    </li>
-                    <li>
-                        <p>Cocina a fuego medio sin revolver con cuchara; solo mueve un poco el molde si ves que se dora de un lado más que del otro.
-</p>
-                    </li>
-                    <li>
-                        
-                        <p>Cuando tenga un color dorado ámbar (cuidado, si se pone muy oscuro amarga), espárcelo por todas las paredes del molde y deja que se enfríe y endurezca.</p>
-                    </li>
+                    <li><p>Colocar el azúcar con agua en un molde metálico.</p></li>
+                    <li><p>Cocinar sin revolver.</p></li>
+                    <li><p>Cuando esté ámbar, cubrir el molde.</p></li>
                 </ul>
+
                 <h1>Mezclar los Ingredientes</h1>
                 <ul>
-                <li>
-                    <p>En un bol grande, coloca los 5 huevos y la ½ taza de azúcar.</p>
-                </li>
-                <li>
-                    <p>No uses batidora eléctrica. Usa un batidor de mano o un tenedor y mezcla suavemente. No queremos crear espuma ni burbujas de aire.</p>
-                    
-                </li>
-                <li>
-                    <p>Agrega la leche y la esencia de vainilla. Sigue mezclando con calma hasta que todo esté integrado y el azúcar se haya disuelto.</p>
-                </li>
-                <h1>El Filtrado (Opcional pero recomendado)</h1>
-                <li>
-                    <p>Pasa la mezcla por un colador fino mientras la viertes en el molde con el caramelo ya seco. Esto eliminará cualquier resto de clara de huevo que no se haya mezclado bien, asegurando una textura perfecta.</p>
-                </li>
+                    <li><p>Colocar huevos y azúcar.</p></li>
+                    <li><p>Mezclar suave, sin generar aire.</p></li>
+                    <li><p>Agregar leche y vainilla.</p></li>
+                </ul>
+
+                <h1>El Filtrado</h1>
+                <ul>
+                    <li><p>Pasar por colador antes del molde.</p></li>
+                </ul>
+
                 <h1>Cocción al Baño María</h1>
-                <li>
-                    <p>Este es el paso más importante para que el flan no se hierva.</p>
-                </li>
-                <li>
-                    <p>Tapa el molde con papel aluminio para que no le entre agua ni se dore de más por arriba.</p>
-                </li>
-                <li>
-                    <p>Coloca el molde dentro de una fuente más grande y llena esa fuente con agua caliente hasta que cubra la mitad de la altura del molde del flan.</p>
-                </li>
-                <li>
-                    <p>Lleva al horno precalentado a 160°C (fuego bajo-medio) por unos 50 a 60 minutos</p>
-                </li>
+                <ul>
+                    <li><p>Cubrir con aluminio.</p></li>
+                    <li><p>Horno a 160°C por 50-60 minutos.</p></li>
+                </ul>
+
                 <h1>La Prueba del Palillo</h1>
-                <li>
-                    <p>Introduce un palillo o la punta de un cuchillo. Si sale limpio (o apenas húmedo, pero no líquido), ya está listo. El centro se verá un poco "gelatinoso" o tembloroso, pero terminará de cuajar al enfriarse.</p>
-                </li>
+                <ul>
+                    <li><p>Debe salir limpio.</p></li>
+                </ul>
+
                 <h1>Enfriado y Desmolde</h1>
-                <li>
-                <p>Saca el molde del agua y deja que alcance temperatura ambiente</p>
-            </li>
-            <li>
-                <p>Luego, mételo al refrigerador por al menos 4 horas (lo ideal es de un día para otro).</p>
-            </li>
-            <li>
-                <p>Para desmoldar, pasa un cuchillo fino por los bordes, coloca un plato encima y dale la vuelta con un movimiento rápido y decidido.</p>
-            </li>
-             </ul>
-             
-        </section>
-        
+                <ul>
+                    <li><p>Dejar enfriar.</p></li>
+                    <li><p>Llevar a la heladera.</p></li>
+                    <li><p>Desmoldar con cuidado.</p></li>
+                </ul>
+            </section>
 
-        
-        <section
- class="seccion-cards">
- <h2>Nuestros Secretos</h2>
- <div class="contenedor-cards">
-     
-        <article class="card">
-            <h3>Ingredientes Frescos</h3>
-            <p>Usamos productos seleccionados de la mejor calidad para asegurar el sabor.</p>
-        </article>
-        
-        <article class="card">
-            <h3>Recetas Caseras</h3>
-            <p>Pasos explicados de generación en generación para un resultado auténtico.</p>
-        </article>
-        
-        <article class="card">
-            <h3>Tips de Cocina</h3>
-            <p>Pequeños trucos que marcan la diferencia en cada plato que prepares.</p>
-        </article>
-        
-    </div>
-</section>
+            <!-- CARDS -->
+            <section class="seccion-cards">
+                <h2>Nuestros Secretos</h2>
 
-</main>
-<section class="contacto-container" id="contacto">
-        <div class="contacto-card">
-            <h2 class="titulo-contacto">¿Tienes dudas sobre la receta?</h2>
-            <p class="subtitulo-contacto">Escríbeme y te ayudaré con tu flan o postre.</p>
+                <div class="contenedor-cards">
+                    <article class="card">
+                        <h3>Ingredientes Frescos</h3>
+                        <p>Usamos productos de calidad.</p>
+                    </article>
 
-            <form action="#" method="POST" class="formulario">
-                
-                <div class="campo">
-                    <label for="nombre">Nombre:</label>
-                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    <article class="card">
+                        <h3>Recetas Caseras</h3>
+                        <p>Tradición familiar.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Tips de Cocina</h3>
+                        <p>Trucos para tu cocina.</p>
+                    </article>
                 </div>
+            </section>
 
-                <div class="campo">
-                    <label for="email">Correo Electrónico:</label>
-                    <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+            <!-- CONTACTO -->
+            <section class="contacto-container" id="contacto">
+                <div class="contacto-card">
+                    <h2 class="titulo-contacto">¿Tienes dudas sobre la receta?</h2>
+                    <p class="subtitulo-contacto">Escríbeme y te ayudaré con tu flan o postre.</p>
+
+                    <form action="#" method="POST" class="formulario">
+                        <div class="campo">
+                            <label for="nombre">Nombre:</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="email">Correo Electrónico:</label>
+                            <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="mensaje">Tu mensaje:</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder="¿Cómo te quedó la receta?" required></textarea>
+                        </div>
+
+                        <button type="submit" class="boton-enviar">Enviar Mensaje</button>
+                    </form>
                 </div>
+            </section>
+            <section class="galeria-proyectos">
+                <h2 class="titulo-galeria">Mis Proyectos</h2>
 
-                <div class="campo">
-                    <label for="mensaje">Tu mensaje:</label>
-                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="¿Cómo te quedó la receta?" required></textarea>
+                <div class="grid-galeria">
+
+                    <article class="tarjeta">
+                        <div class="icono">💻</div>
+                        <h3>Proyecto Web</h3>
+                        <p>Desarrollo de sitios modernos usando HTML, CSS y JavaScript.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">📱</div>
+                        <h3>App Mobile</h3>
+                        <p>Aplicaciones responsivas con diseño intuitivo.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">⚙️</div>
+                        <h3>Automatizaciones</h3>
+                        <p>Scripts y herramientas para automatizar tareas.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🎨</div>
+                        <h3>Diseño UI</h3>
+                        <p>Interfaces limpias, modernas y orientadas a la experiencia del usuario.</p>
+                    </article>
+
                 </div>
+            </section>
+            <!-- HERO -->
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Donato Prieto</h1>
+                    <p>Desarrollador Web Junior</p>
+                    <a href="contact.html" class="btn-cta">¡Contáctame!</a>
+                </div>
+            </section>
 
-                <button type="submit" class="boton-enviar">
-                    Enviar Mensaje
-                </button>
+        </main>
 
-            </form>
-        </div>
-    </section>
-
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Donato Prieto</h1>
-            <p>Desarrollador Web Junior</p>
-            <a href="contact.html" class="btn-cta">¡Contáctame!</a>
-        </div>
-    </section>
-    <footer class="footer-principal">
-        <div class="footer-content">
-            <p>&copy; 2026 </p>
-            <div class="redes">
-                <a href="#">Instagram</a>
-                <a href="#">https://github.com/ElDonaa</a>
-                <a href="#">Whatsapp</a>
+        <!-- ========== FOOTER ========== -->
+        <footer class="footer-principal footer-area">
+            <div class="footer-content">
+                <p>&copy; 2026 </p>
+                <div class="redes">
+                    <a href="#">Instagram</a>
+                    <a href="#">https://github.com/ElDonaa</a>
+                    <a href="#">Whatsapp</a>
+                </div>
             </div>
-        </div>
-     
-    
-</footer>
-    
+        </footer>
+
+    </div>
+
 </body>
 </html>
